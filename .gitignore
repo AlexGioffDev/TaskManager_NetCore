@@ -1,0 +1,41 @@
+# Build
+bin/
+obj/
+
+# Secrets e configurazioni locali
+appsettings.Development.json
+*.user
+secrets.json
+
+# User Secrets (per sicurezza)
+**/Properties/launchSettings.json
+
+# Entity Framework migrations temporanee
+# (le migrazioni VANNO committate, non aggiungerle qui)
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.suo
+*.userprefs
+
+# Log
+*.log
+logs/
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Pubblicazione
+publish/
